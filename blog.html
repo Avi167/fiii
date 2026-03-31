@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dental Health Blog | Nims Dental Clinic Pokhara</title>
+    <meta name="description" content="Read expert dental health articles from Nims Dental Clinic in Pokhara. Learn about preventive care, treatments, oral hygiene tips, and more from our experienced dental team.">
+    <meta name="keywords" content="dental blog pokhara, oral health tips, dental care articles, dentist blog nepal, dental advice">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Nims Dental Clinic">
+    <link rel="canonical" href="https://nimsdentalclinic.com.np/blog.html">
+    <link rel="alternate" href="https://nimsdentalclinic.com.np/blog.html" hreflang="en-np">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        .medical-gradient { background: linear-gradient(135deg, #023e8a 0%, #0077b6 100%); }
+        .blog-card { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .blog-card:hover { transform: translateY(-8px); box-shadow: 0 25px 50px -12px rgba(0,0,0,0.15); }
+        .category-badge { transition: all 0.3s ease; }
+        .category-badge:hover { transform: scale(1.05); }
+        html { scroll-behavior: smooth; }
+        .blog-content h2 { font-size: 1.5rem; font-weight: 700; color: #1e3a8a; margin-top: 1.5rem; margin-bottom: 0.75rem; }
+        .blog-content p { margin-bottom: 1rem; line-height: 1.75; color: #4b5563; }
+        .modal { display: none; position: fixed; z-index: 100; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.5); backdrop-filter: blur(5px); }
+        .modal-content { background-color: #fefefe; margin: 2% auto; padding: 0; border-radius: 1.5rem; width: 90%; max-width: 900px; max-height: 90vh; overflow-y: auto; }
+        .close { color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer; padding: 1rem; }
+        .close:hover { color: #000; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Floating Contact Buttons -->
+    <div class="fixed bottom-20 right-6 z-50 flex flex-col gap-3">
+        <a href="https://wa.me/9779765651020" aria-label="Chat on WhatsApp" class="bg-green-500 text-white p-4 rounded-full shadow-2xl hover:scale-110 transition duration-300">
+            <i class="fab fa-whatsapp text-2xl"></i>
+        </a>
+        <a href="tel:9765651020" aria-label="Call Nims Dental Clinic" class="bg-blue-700 text-white p-4 rounded-full shadow-2xl hover:scale-110 transition duration-300 animate-pulse">
+            <i class="fas fa-phone-alt text-2xl"></i>
+        </a>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-40 bg-white/95 backdrop-blur shadow-sm border-b" role="navigation" aria-label="Main Navigation">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between h-20 items-center">
+            <a href="index.html" class="text-2xl font-black text-blue-900">NIMS<span class="text-sky-500">DENTAL</span></a>
+            <div class="hidden lg:flex space-x-8 font-bold text-gray-600 text-xs uppercase tracking-widest">
+                <a href="index.html" class="hover:text-sky-600">Home</a>
+                <a href="index.html#treatments" class="hover:text-sky-600">Treatments</a>
+                <a href="about.html" class="hover:text-sky-600">About Us</a>
+                <a href="blog.html" class="text-sky-600">Blog</a>
+                <a href="index.html#faq" class="hover:text-sky-600">FAQ</a>
+                <a href="index.html#contact" class="hover:text-sky-600">Contact</a>
+            </div>
+            <a href="tel:9765651020" class="medical-gradient text-white px-6 py-2 rounded-full font-bold text-sm shadow-lg">CALL 9765651020</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="pt-40 pb-20 medical-gradient text-white text-center">
+        <div class="max-w-4xl mx-auto px-4" data-aos="fade-up">
+            <p class="text-sky-300 font-black tracking-widest uppercase text-xs mb-4">Dental Knowledge Hub</p>
+            <h1 class="text-5xl md:text-6xl font-black mb-6">Dental Health Blog</h1>
+            <p class="text-sky-100 text-lg max-w-2xl mx-auto">Expert tips, guides, and insights from the dental professionals at Nims Dental Clinic in Pokhara. Learn how to maintain a healthy, beautiful smile.</p>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="bg-white border-b py-3">
+        <div class="max-w-7xl mx-auto px-4 text-sm text-gray-500">
+            <a href="index.html" class="hover:text-sky-600">Home</a> <span class="mx-2">›</span> <span class="text-blue-900 font-semibold">Blog</span>
+        </div>
+    </div>
+
+    <!-- Category Filter -->
+    <section class="py-8 bg-white border-b">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-wrap gap-3 justify-center">
+                <button onclick="filterBlogs('all')" class="category-badge px-5 py-2 rounded-full bg-blue-900 text-white text-sm font-semibold" id="filter-all">All Posts</button>
+                <button onclick="filterBlogs('preventive')" class="category-badge px-5 py-2 rounded-full bg-slate-100 text-slate-600 hover:bg-sky-100 hover:text-sky-600 text-sm font-semibold" id="filter-preventive">Preventive Care</button>
+                <button onclick="filterBlogs('restorative')" class="category-badge px-5 py-2 rounded-full bg-slate-100 text-slate-600 hover:bg-sky-100 hover:text-sky-600 text-sm font-semibold" id="filter-restorative">Restorative Dentistry</button>
+                <button onclick="filterBlogs('cosmetic')" class="category-badge px-5 py-2 rounded-full bg-slate-100 text-slate-600 hover:bg-sky-100 hover:text-sky-600 text-sm font-semibold" id="filter-cosmetic">Cosmetic Dentistry</button>
+                <button onclick="filterBlogs('orthodontics')" class="category-badge px-5 py-2 rounded-full bg-slate-100 text-slate-600 hover:bg-sky-100 hover:text-sky-600 text-sm font-semibold" id="filter-orthodontics">Orthodontics</button>
+                <button onclick="filterBlogs('emergency')" class="category-badge px-5 py-2 rounded-full bg-slate-100 text-slate-600 hover:bg-sky-100 hover:text-sky-600 text-sm font-semibold" id="filter-emergency">Emergency Care</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section class="py-16 bg-slate-50" aria-label="Blog Posts">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="blog-grid">
+
+                <!-- Blog Post 1 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="0" data-category="preventive">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=700" alt="How to Prevent Tooth Decay: A Complete Guide to Cavity Prevention" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Preventive Care</span>
+                            <span>•</span>
+                            <time datetime="2026-01-01">March 15, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">How to Prevent Tooth Decay: A Complete Guide to Cavity Prevention</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Learn proven strategies to prevent tooth decay and cavities. Discover effective brushing techniques, dietary tips, and professional treatments available at Nims Dental Clinic in Pokhara.</p>
+                        <button onclick="openBlogModal(1)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="50" data-category="preventive">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=700" alt="Benefits of Professional Teeth Cleaning: Why You Need It Every 6 Months" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Preventive Care</span>
+                            <span>•</span>
+                            <time datetime="2026-02-01">March 12, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Benefits of Professional Teeth Cleaning: Why You Need It Every 6 Months</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Discover why professional teeth cleaning every six months is essential for optimal oral health. Learn about scaling, polishing, and gum disease prevention at Nims Dental Clinic.</p>
+                        <button onclick="openBlogModal(2)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="100" data-category="restorative">
+                    <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&q=80&w=700" alt="Root Canal Treatment in Pokhara: Everything You Need to Know" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Restorative Dentistry</span>
+                            <span>•</span>
+                            <time datetime="2026-03-01">March 10, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Root Canal Treatment in Pokhara: Everything You Need to Know</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Learn about painless root canal treatment at Nims Dental Clinic. Understand the procedure, recovery time, and why RCT is the best way to save your natural tooth.</p>
+                        <button onclick="openBlogModal(3)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 4 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="0" data-category="restorative">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=700" alt="Dental Implants in Pokhara: The Permanent Solution for Missing Teeth" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Restorative Dentistry</span>
+                            <span>•</span>
+                            <time datetime="2026-04-01">March 8, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Dental Implants in Pokhara: The Permanent Solution for Missing Teeth</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Discover why dental implants are the gold standard for tooth replacement. Learn about the implant procedure, benefits, and costs at Nims Dental Clinic in Pokhara.</p>
+                        <button onclick="openBlogModal(4)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="50" data-category="cosmetic">
+                    <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&q=80&w=700" alt="Teeth Whitening: Professional vs. At-Home Methods" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Cosmetic Dentistry</span>
+                            <span>•</span>
+                            <time datetime="2026-05-01">March 5, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Teeth Whitening: Professional vs. At-Home Methods</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Compare professional teeth whitening at Nims Dental Clinic with over-the-counter options. Learn which method delivers the best results for your smile.</p>
+                        <button onclick="openBlogModal(5)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="100" data-category="orthodontics">
+                    <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&q=80&w=700" alt="Orthodontics in Pokhara: Braces and Aligners for a Perfect Smile" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Orthodontics</span>
+                            <span>•</span>
+                            <time datetime="2026-06-01">March 3, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Orthodontics in Pokhara: Braces and Aligners for a Perfect Smile</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Explore orthodontic treatment options at Nims Dental Clinic. From traditional braces to clear aligners, find the best solution for straightening your teeth in Pokhara.</p>
+                        <button onclick="openBlogModal(6)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 7 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="0" data-category="restorative">
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=700" alt="Dental Crowns and Bridges: Restoring Your Smile in Pokhara" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Restorative Dentistry</span>
+                            <span>•</span>
+                            <time datetime="2026-07-01">February 28, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Dental Crowns and Bridges: Restoring Your Smile in Pokhara</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Learn how dental crowns and bridges can restore damaged or missing teeth. Discover the types, procedures, and benefits at Nims Dental Clinic in Pokhara.</p>
+                        <button onclick="openBlogModal(7)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 8 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="50" data-category="emergency">
+                    <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&q=80&w=700" alt="Wisdom Teeth Removal: What to Expect in Pokhara" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Oral Surgery</span>
+                            <span>•</span>
+                            <time datetime="2026-08-01">February 25, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Wisdom Teeth Removal: What to Expect in Pokhara</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Get expert wisdom teeth extraction at Nims Dental Clinic. Learn about the procedure, recovery tips, and when removal is necessary.</p>
+                        <button onclick="openBlogModal(8)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 9 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="100" data-category="preventive">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=700" alt="Gum Disease Treatment: Protecting Your Oral Health in Pokhara" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Periodontal Care</span>
+                            <span>•</span>
+                            <time datetime="2026-09-01">February 22, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Gum Disease Treatment: Protecting Your Oral Health in Pokhara</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Learn about gum disease stages, symptoms, and treatments at Nims Dental Clinic. Early intervention can save your teeth and improve your overall health.</p>
+                        <button onclick="openBlogModal(9)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 10 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="0" data-category="preventive">
+                    <img src="https://images.unsplash.com/photo-1445527815219-ecbfec67492e?auto=format&fit=crop&q=80&w=700" alt="Child Dental Care: Building Healthy Habits Early in Pokhara" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Pediatric Dentistry</span>
+                            <span>•</span>
+                            <time datetime="2026-10-01">February 20, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Child Dental Care: Building Healthy Habits Early in Pokhara</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Discover expert pediatric dental care at Nims Dental Clinic. Learn when to start dental visits, cavity prevention tips, and how to make dental care fun for kids.</p>
+                        <button onclick="openBlogModal(10)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 11 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="50" data-category="emergency">
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=700" alt="Emergency Dental Care in Pokhara: What to Do When Pain Strikes" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Emergency Care</span>
+                            <span>•</span>
+                            <time datetime="2026-11-01">February 18, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Emergency Dental Care in Pokhara: What to Do When Pain Strikes</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Need urgent dental care in Pokhara? Nims Dental Clinic offers same-day emergency appointments. Learn what constitutes a dental emergency and how we can help.</p>
+                        <button onclick="openBlogModal(11)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 12 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="100" data-category="preventive">
+                    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&q=80&w=700" alt="Dental X-Rays: Why They Are Essential for Your Oral Health" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Diagnostic Dentistry</span>
+                            <span>•</span>
+                            <time datetime="2026-12-01">February 15, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Dental X-Rays: Why They Are Essential for Your Oral Health</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Understand the importance of digital dental X-rays at Nims Dental Clinic. Learn about safety, types of X-rays, and how they help detect hidden dental problems.</p>
+                        <button onclick="openBlogModal(12)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 13 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="0" data-category="preventive">
+                    <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&q=80&w=700" alt="Tooth Sensitivity: Causes and Treatments in Pokhara" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Common Problems</span>
+                            <span>•</span>
+                            <time datetime="2026-13-01">February 12, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Tooth Sensitivity: Causes and Treatments in Pokhara</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Experiencing tooth sensitivity? Learn about common causes and effective treatments available at Nims Dental Clinic in Pokhara to relieve your discomfort.</p>
+                        <button onclick="openBlogModal(13)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 14 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="50" data-category="preventive">
+                    <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&q=80&w=700" alt="Bad Breath Solutions: How to Freshen Your Breath in Pokhara" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Oral Health</span>
+                            <span>•</span>
+                            <time datetime="2026-14-01">February 10, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Bad Breath Solutions: How to Freshen Your Breath in Pokhara</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Struggling with persistent bad breath? Discover the causes and effective treatments available at Nims Dental Clinic to help you achieve fresh, confident breath.</p>
+                        <button onclick="openBlogModal(14)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 15 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="100" data-category="cosmetic">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=700" alt="Smile Makeover: Transform Your Smile at Nims Dental Clinic" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Cosmetic Dentistry</span>
+                            <span>•</span>
+                            <time datetime="2026-15-01">February 8, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Smile Makeover: Transform Your Smile at Nims Dental Clinic</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Dreaming of a perfect smile? Learn about comprehensive smile makeover options including veneers, whitening, and more at Nims Dental Clinic in Pokhara.</p>
+                        <button onclick="openBlogModal(15)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 16 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="0" data-category="restorative">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=700" alt="Dental Fillings: Types, Procedure, and Aftercare in Pokhara" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Restorative Dentistry</span>
+                            <span>•</span>
+                            <time datetime="2026-16-01">February 5, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Dental Fillings: Types, Procedure, and Aftercare in Pokhara</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Learn about different types of dental fillings available at Nims Dental Clinic. Understand the filling procedure and how to care for your restored tooth.</p>
+                        <button onclick="openBlogModal(16)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 17 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="50" data-category="preventive">
+                    <img src="https://images.unsplash.com/photo-1461896836934-voices-640?auto=format&fit=crop&q=80&w=700" alt="Mouthguards: Protecting Your Teeth During Sports in Pokhara" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Preventive Care</span>
+                            <span>•</span>
+                            <time datetime="2026-17-01">February 3, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Mouthguards: Protecting Your Teeth During Sports in Pokhara</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Protect your teeth during sports with custom mouthguards from Nims Dental Clinic. Learn about types of mouthguards and why custom-fit is best.</p>
+                        <button onclick="openBlogModal(17)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 18 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="100" data-category="preventive">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=700" alt="Dental Care for Seniors: Maintaining Oral Health as You Age" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Geriatric Dentistry</span>
+                            <span>•</span>
+                            <time datetime="2026-18-01">February 1, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Dental Care for Seniors: Maintaining Oral Health as You Age</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Specialized dental care for seniors at Nims Dental Clinic. Learn about common age-related dental issues and how to maintain a healthy smile in your golden years.</p>
+                        <button onclick="openBlogModal(18)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 19 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="0" data-category="preventive">
+                    <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&q=80&w=700" alt="TMJ Disorders: Symptoms and Treatment in Pokhara" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Specialized Dentistry</span>
+                            <span>•</span>
+                            <time datetime="2026-19-01">January 28, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">TMJ Disorders: Symptoms and Treatment in Pokhara</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Experiencing jaw pain or clicking? Learn about TMJ disorders, their symptoms, and effective treatments available at Nims Dental Clinic in Pokhara.</p>
+                        <button onclick="openBlogModal(19)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 20 -->
+                <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100" data-aos="fade-up" data-aos-delay="50" data-category="preventive">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=700" alt="Oral Cancer Screening: Early Detection Saves Lives in Pokhara" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <span class="bg-sky-100 text-sky-600 px-2 py-1 rounded-full font-semibold">Preventive Care</span>
+                            <span>•</span>
+                            <time datetime="2026-20-01">January 25, 2026</time>
+                        </div>
+                        <h3 class="text-lg font-bold text-blue-900 mb-3 line-clamp-2">Oral Cancer Screening: Early Detection Saves Lives in Pokhara</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4 line-clamp-3">Learn about the importance of oral cancer screening at Nims Dental Clinic. Early detection significantly improves survival rates. Schedule your screening today.</p>
+                        <button onclick="openBlogModal(20)" class="text-sky-600 font-bold text-sm hover:underline">Read Full Article →</button>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 medical-gradient text-white text-center">
+        <div class="max-w-3xl mx-auto px-4" data-aos="fade-up">
+            <h3 class="text-4xl font-black mb-4">Have Questions About Your Dental Health?</h3>
+            <p class="text-sky-200 mb-8 text-lg">Our experienced dental team is here to help. Schedule a consultation at Nims Dental Clinic in Pokhara today.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/9779765651020" class="bg-green-500 text-white px-10 py-4 rounded-xl font-black shadow-xl hover:bg-green-600 transition">
+                    <i class="fab fa-whatsapp mr-2"></i>WhatsApp Us
+                </a>
+                <a href="tel:9765651020" class="border-2 border-white/40 px-10 py-4 rounded-xl font-black hover:bg-white/10 transition">
+                    <i class="fas fa-phone mr-2"></i>9765651020
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 text-white py-16 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <p class="font-black text-xl mb-4">NIMS<span class="text-sky-400">DENTAL</span></p>
+                    <p class="text-blue-300 text-sm leading-relaxed">Professional dental care in Pokhara. Trusted by 3000+ patients. Open every day from 6AM to 10PM.</p>
+                </div>
+                <div>
+                    <p class="font-bold text-sm uppercase tracking-widest mb-4 text-blue-400">Quick Links</p>
+                    <div class="space-y-2 text-sm text-blue-300">
+                        <a href="index.html" class="block hover:text-white">Home</a>
+                        <a href="about.html" class="block hover:text-white">About Us</a>
+                        <a href="blog.html" class="block hover:text-white">Blog</a>
+                        <a href="index.html#contact" class="block hover:text-white">Contact</a>
+                        <a href="privacy.html" class="block hover:text-white">Privacy Policy</a>
+                        <a href="terms.html" class="block hover:text-white">Terms of Service</a>
+                        <a href="disclaimer.html" class="block hover:text-white">Disclaimer</a>
+                    </div>
+                </div>
+                <div>
+                    <p class="font-bold text-sm uppercase tracking-widest mb-4 text-blue-400">Contact Info</p>
+                    <div class="space-y-3 text-sm text-blue-300">
+                        <p><i class="fas fa-map-marker-alt mr-2 text-sky-400"></i>Simalchour-8, Pokhara, Nepal</p>
+                        <p><i class="fas fa-clock mr-2 text-sky-400"></i>Mon–Sun: 6:00 AM – 10:00 PM</p>
+                        <p><i class="fas fa-phone mr-2 text-sky-400"></i><a href="tel:9765651020" class="hover:text-white">9765651020</a></p>
+                        <p><i class="fas fa-envelope mr-2 text-sky-400"></i><a href="mailto:nimsdentalclinic@gmail.com" class="hover:text-white">nimsdentalclinic@gmail.com</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 text-center">
+                <p class="text-xs text-blue-500 tracking-widest uppercase">© 2026 Nims Dental Clinic. All Rights Reserved. | Professional Dental Services in Pokhara, Nepal.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="fixed bottom-0 left-0 w-full bg-blue-900 text-white flex justify-between items-center px-6 py-3 md:hidden z-50">
+        <div class="text-sm">
+            <p class="font-bold">Need a Dentist?</p>
+            <p class="text-xs text-blue-200">Nims Dental Clinic, Pokhara</p>
+        </div>
+        <a href="tel:+9779765651020" class="bg-green-500 px-6 py-2 rounded-full font-bold shadow-lg">📞 Call Now</a>
+    </div>
+
+    <!-- Blog Modal -->
+    <div id="blogModal" class="modal">
+        <div class="modal-content">
+            <div class="sticky top-0 bg-white border-b px-6 py-4 flex justify-between items-center">
+                <span id="modalCategory" class="bg-sky-100 text-sky-600 px-3 py-1 rounded-full text-sm font-semibold">Category</span>
+                <span class="close" onclick="closeBlogModal()">&times;</span>
+            </div>
+            <div class="p-6 md:p-10">
+                <img id="modalImage" src="" alt="" class="w-full h-64 object-cover rounded-2xl mb-6">
+                <div class="flex items-center gap-3 text-sm text-gray-400 mb-4">
+                    <span><i class="fas fa-user-md mr-1 text-sky-500"></i> Nims Dental Team</span>
+                    <span>•</span>
+                    <time id="modalDate" datetime="">Date</time>
+                </div>
+                <h2 id="modalTitle" class="text-3xl font-bold text-blue-900 mb-6">Title</h2>
+                <div id="modalContent" class="blog-content text-gray-600 leading-relaxed">
+                    <!-- Content will be loaded here -->
+                </div>
+                <div class="mt-10 pt-6 border-t">
+                    <p class="text-gray-500 mb-4">Need professional dental care? Contact Nims Dental Clinic today.</p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="tel:9765651020" class="medical-gradient text-white px-8 py-3 rounded-xl font-bold text-center shadow-lg">
+                            <i class="fas fa-phone mr-2"></i>Call 9765651020
+                        </a>
+                        <a href="https://wa.me/9779765651020" class="bg-green-500 text-white px-8 py-3 rounded-xl font-bold text-center shadow-lg">
+                            <i class="fab fa-whatsapp mr-2"></i>WhatsApp Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+
+        // Blog posts data
+        const blogPosts = {
+
+            1: {
+                title: "How to Prevent Tooth Decay: A Complete Guide to Cavity Prevention",
+                category: "Oral Health",
+                date: "2026-03-15",
+                image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Tooth decay is one of the most common dental problems affecting people of all ages in Nepal and worldwide. At Nims Dental Clinic in Pokhara, we believe that prevention is always better than cure. This comprehensive guide will help you understand how to prevent tooth decay effectively and maintain a healthy, beautiful smile for life.</p><h2>Understanding Tooth Decay</h2><p>Tooth decay, also known as dental caries or cavities, occurs when bacteria in your mouth produce acids that erode the enamel—the protective outer layer of your teeth. This process begins when you consume sugary or starchy foods and drinks. The bacteria feed on these carbohydrates and produce acids as a byproduct. Over time, these acids dissolve the minerals in your enamel, creating tiny holes that can grow larger if left untreated.</p><p>The good news is that tooth decay is largely preventable with proper oral hygiene habits and regular dental care. Our team at Nims Dental Clinic has helped thousands of patients in Pokhara maintain cavity-free smiles through education and preventive care.</p><h2>Effective Brushing Techniques</h2><p>Proper brushing is the foundation of good oral health. We recommend brushing your teeth at least twice a day—once in the morning and once before bed. Use a soft-bristled toothbrush and fluoride toothpaste. Hold your brush at a 45-degree angle to your gums and use gentle, circular motions. Make sure to brush all surfaces of your teeth, including the outer, inner, and chewing surfaces.</p><p>Many people rush through brushing, spending only 30 seconds or less. However, you should brush for at least two minutes each time. Consider using a timer or an electric toothbrush with a built-in timer to ensure you\'re brushing long enough. Replace your toothbrush every three to four months, or sooner if the bristles become frayed.</p><h2>The Importance of Flossing</h2><p>While brushing cleans the surfaces of your teeth, flossing is essential for removing plaque and food particles from between your teeth and under the gumline—areas your toothbrush can\'t reach. Floss at least once a day, preferably before bedtime. If you find traditional floss difficult to use, try floss picks, interdental brushes, or a water flosser.</p><h2>Dietary Recommendations</h2><p>What you eat and drink significantly impacts your oral health. Limit sugary foods and beverages, including soda, candy, cookies, and even fruit juices. When you do consume sugary items, try to have them with meals rather than as snacks throughout the day. This reduces the frequency of acid attacks on your teeth.</p><p>Eat plenty of tooth-friendly foods like crunchy fruits and vegetables (apples, carrots, celery), dairy products rich in calcium, and foods high in phosphorus. Drink plenty of water, especially after meals, to help wash away food particles and bacteria.</p><h2>Regular Dental Checkups</h2><p>Even with excellent home care, professional cleanings and examinations are crucial. Visit Nims Dental Clinic in Pokhara every six months for a thorough cleaning and checkup. Our experienced dentists can detect early signs of decay and provide treatments like fluoride applications and dental sealants to protect your teeth.</p><h2>Additional Preventive Measures</h2><p>Consider these additional strategies: use fluoride mouthwash daily, chew sugar-free gum to stimulate saliva production, avoid smoking and excessive alcohol consumption, and wear a mouthguard during sports activities. For children, dental sealants can provide extra protection against cavities on chewing surfaces.</p><p>By following these guidelines and partnering with Nims Dental Clinic for your preventive care, you can significantly reduce your risk of tooth decay and enjoy a lifetime of healthy smiles. Contact us today at 9765651020 to schedule your next checkup.</p>`
+            },
+
+            2: {
+                title: "Benefits of Professional Teeth Cleaning: Why You Need It Every 6 Months",
+                category: "Preventive Care",
+                date: "2026-03-12",
+                image: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Many people wonder why they need professional teeth cleaning when they brush and floss regularly at home. The truth is that even the most diligent oral hygiene routine cannot completely remove all plaque and tartar buildup. At Nims Dental Clinic in Pokhara, we emphasize the importance of professional teeth cleaning every six months as a cornerstone of preventive dental care.</p><h2>What Happens During Professional Teeth Cleaning</h2><p>Professional teeth cleaning, also known as dental prophylaxis, involves several important steps that go far beyond what you can achieve at home. Our skilled dental hygienists at Nims Dental Clinic use specialized tools and techniques to thoroughly clean your teeth and gums.</p><p>The process typically begins with a physical examination of your entire mouth. We check for signs of gum disease, cavities, and other oral health issues. Next, we use an ultrasonic scaler to remove tartar (calculus) buildup from your teeth. Tartar is hardened plaque that cannot be removed by brushing or flossing alone. This step is crucial because tartar harbors bacteria that can cause gum disease and tooth decay.</p><h2>Scaling and Root Planing</h2><p>For patients with early signs of gum disease, we may recommend scaling and root planing, a deeper cleaning procedure. This involves cleaning below the gumline to remove plaque and tartar from the tooth roots, helping gums reattach to teeth and preventing further progression of periodontal disease.</p><h2>Polishing for a Brighter Smile</h2><p>After scaling, we polish your teeth using a special paste and rotating brush. This removes surface stains from coffee, tea, wine, and tobacco, leaving your teeth noticeably smoother and brighter. Polished teeth are also more resistant to future plaque buildup because the smooth surface makes it harder for bacteria to adhere.</p><h2>Health Benefits Beyond Your Mouth</h2><p>Research has shown strong connections between oral health and overall health. Regular professional cleanings can help reduce your risk of heart disease, stroke, diabetes complications, and respiratory infections. The bacteria that cause gum disease can enter your bloodstream and affect other parts of your body.</p><p>Pregnant women should be especially diligent about dental cleanings, as gum disease has been linked to premature birth and low birth weight. At Nims Dental Clinic, we provide gentle, safe cleanings for expectant mothers.</p><h2>Early Detection Saves Money and Pain</h2><p>Regular cleaning appointments allow our dentists to catch problems early when they\'re easier and less expensive to treat. Small cavities can be filled simply, but if left untreated, they may require root canal treatment or extraction. Early gum disease (gingivitis) is reversible, but advanced periodontal disease can cause permanent damage.</p><h2>What to Expect at Nims Dental Clinic</h2><p>Our professional teeth cleaning service in Pokhara is thorough yet gentle. We use modern equipment and techniques to ensure your comfort throughout the procedure. Most cleanings take 30 to 60 minutes, depending on your individual needs. After your cleaning, we\'ll provide personalized recommendations for maintaining your oral health at home.</p><p>Don\'t wait until you have a problem to visit the dentist. Schedule your professional teeth cleaning at Nims Dental Clinic today by calling 9765651020. Your smile—and your overall health—will thank you.</p>`
+            },
+
+            3: {
+                title: "Root Canal Treatment in Pokhara: Everything You Need to Know",
+                category: "Treatments",
+                date: "2026-03-10",
+                image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Root canal treatment (RCT) is one of the most misunderstood dental procedures. Many people associate it with pain and discomfort, but modern root canal therapy at Nims Dental Clinic in Pokhara is virtually painless and highly effective at saving damaged teeth. If you\'re experiencing severe tooth pain, sensitivity, or swelling, root canal treatment may be the solution you need.</p><h2>What Is Root Canal Treatment</h2><p>Root canal treatment is a dental procedure designed to save a tooth that has become infected or severely damaged. Inside each tooth is a soft tissue called pulp, which contains nerves, blood vessels, and connective tissue. When this pulp becomes infected due to deep decay, repeated dental procedures, cracks, or trauma, it can cause severe pain and lead to an abscess if left untreated.</p><p>During root canal treatment, our experienced dentists at Nims Dental Clinic carefully remove the infected pulp, clean and disinfect the inside of the tooth, and then fill and seal the space. Contrary to popular belief, this procedure actually relieves pain rather than causing it.</p><h2>Signs You May Need Root Canal Treatment</h2><p>Several symptoms may indicate the need for root canal therapy. These include severe toothache when chewing or applying pressure, prolonged sensitivity to hot or cold temperatures, discoloration of the tooth, swelling and tenderness in nearby gums, and a persistent pimple on the gums. If you experience any of these symptoms, contact Nims Dental Clinic immediately at 9765651020.</p><h2>The Root Canal Procedure at Nims Dental Clinic</h2><p>Our root canal treatment process is designed to be as comfortable and efficient as possible. First, we take digital X-rays to assess the extent of the infection. Then, we administer local anesthesia to numb the area completely—you won\'t feel any pain during the procedure.</p><p>Next, we create a small opening in the tooth to access the pulp chamber. Using specialized instruments, we remove the infected pulp and clean the root canals thoroughly. We then shape the canals and fill them with a biocompatible material called gutta-percha. Finally, we seal the tooth with a temporary or permanent filling.</p><h2>After Root Canal Treatment</h2><p>Most patients experience immediate relief from the pain caused by the infection. You may have some mild discomfort for a few days, which can be managed with over-the-counter pain relievers. We recommend avoiding chewing on the treated tooth until your permanent crown is placed.</p><p>In most cases, a tooth that has undergone root canal treatment will need a crown to protect it and restore its full function. Our team at Nims Dental Clinic will discuss this with you and schedule the appropriate follow-up appointments.</p><h2>Why Choose Nims Dental Clinic for RCT</h2><p>Our clinic in Simalchour-8, Pokhara, is equipped with modern technology for accurate diagnosis and effective treatment. Our dentists have extensive experience in performing root canal therapy with a high success rate. We prioritize patient comfort and use the latest techniques to ensure a painless experience.</p><p>Don\'t let fear prevent you from getting the dental care you need. Root canal treatment at Nims Dental Clinic can save your natural tooth and eliminate pain. Call us today at 9765651020 to schedule a consultation.</p>`
+            },
+
+            4: {
+                title: "Dental Implants in Pokhara: The Permanent Solution for Missing Teeth",
+                category: "Restorative Dentistry",
+                date: "2026-03-08",
+                image: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Missing teeth can affect more than just your appearance—they can impact your ability to eat, speak, and maintain proper oral health. Dental implants have revolutionized tooth replacement, offering a permanent, natural-looking solution that functions just like your original teeth. At Nims Dental Clinic in Pokhara, we specialize in dental implant procedures that restore both smiles and confidence.</p><h2>What Are Dental Implants</h2><p>Dental implants are titanium posts that are surgically placed into your jawbone to serve as artificial tooth roots. Over time, the implant fuses with your bone through a process called osseointegration, creating a strong, stable foundation for replacement teeth. Once healed, a custom-made crown is attached to the implant, completing your restoration.</p><p>Unlike dentures or bridges, dental implants don\'t rely on neighboring teeth for support. They stand independently and help preserve your jawbone by providing the stimulation that natural tooth roots would normally provide.</p><h2>Benefits of Dental Implants</h2><p>Dental implants offer numerous advantages over other tooth replacement options. They look, feel, and function like natural teeth, allowing you to eat your favorite foods with confidence. Implants are permanent and don\'t slip or shift like dentures can. They also help maintain your facial structure by preventing bone loss that occurs when teeth are missing.</p><p>With proper care, dental implants can last a lifetime, making them a cost-effective long-term solution. They don\'t require special cleaning routines—simply brush and floss as you would with natural teeth.</p><h2>The Dental Implant Procedure</h2><p>At Nims Dental Clinic, the dental implant process typically involves several stages. First, we conduct a thorough examination, including digital X-rays and 3D imaging, to assess your jawbone and plan the implant placement. If necessary, we may perform bone grafting to ensure adequate bone support.</p><p>The implant surgery is performed under local anesthesia for your comfort. We place the titanium implant into your jawbone and allow it to heal for several months. During this healing period, a temporary restoration may be provided. Once osseointegration is complete, we attach an abutment and place your permanent crown.</p><h2>Are You a Candidate for Dental Implants</h2><p>Most adults with good general health and adequate jawbone are candidates for dental implants. However, certain conditions like uncontrolled diabetes, heavy smoking, or significant bone loss may affect eligibility. During your consultation at Nims Dental Clinic, we\'ll evaluate your specific situation and discuss the best treatment options for you.</p><h2>Why Choose Nims Dental Clinic</h2><p>Our clinic in Pokhara uses high-quality titanium implants from reputable manufacturers. Our experienced team has successfully placed numerous implants, helping patients regain their smiles and quality of life. We provide comprehensive care from initial consultation through final restoration and follow-up maintenance.</p><p>If you\'re considering dental implants in Pokhara, contact Nims Dental Clinic at 9765651020 to schedule a consultation. Let us help you discover if dental implants are right for you.</p>`
+            },
+
+            5: {
+                title: "Teeth Whitening: Professional vs. At-Home Methods",
+                category: "Cosmetic Dentistry",
+                date: "2026-03-05",
+                image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&q=80&w=800",
+                content: `<p>A bright, white smile can boost your confidence and make a lasting impression. If you\'re considering teeth whitening, you may be wondering whether to choose professional treatment at a dental clinic or try at-home methods. At Nims Dental Clinic in Pokhara, we offer professional teeth whitening services that deliver superior results compared to over-the-counter products.</p><h2>Understanding Teeth Discoloration</h2><p>Before choosing a whitening method, it\'s important to understand why teeth become discolored. Extrinsic stains affect the outer enamel layer and are caused by foods, drinks, and smoking. Coffee, tea, red wine, and tobacco are common culprits. Intrinsic stains occur within the tooth structure and may result from aging, certain medications, trauma, or excessive fluoride exposure during childhood.</p><p>Different types of stains respond differently to whitening treatments. Our dentists at Nims Dental Clinic can evaluate your discoloration and recommend the most effective approach.</p><h2>Professional Teeth Whitening at Nims Dental Clinic</h2><p>Professional teeth whitening performed by our dental team offers several advantages. We use higher-concentration whitening agents that are not available in over-the-counter products, delivering faster and more dramatic results. A typical in-office whitening session can lighten your teeth by several shades in just one visit.</p><p>Our professional whitening procedure begins with protecting your gums and soft tissues. We then apply a professional-strength whitening gel to your teeth, often activating it with a special light for enhanced results. The entire process takes about 60 to 90 minutes, and you\'ll see immediate improvement.</p><h2>At-Home Whitening Options</h2><p>Over-the-counter whitening products include whitening toothpastes, strips, gels, and trays. While these can produce modest improvements for mild surface stains, they have limitations. The whitening agents are much weaker than professional products, so results take longer to achieve and are less dramatic. Additionally, one-size-fits-all trays may not fit properly, leading to uneven whitening or gum irritation.</p><h2>Safety Considerations</h2><p>Professional whitening at Nims Dental Clinic is safer because we carefully protect your gums and monitor the procedure. Some people experience temporary tooth sensitivity after whitening, which we can help manage. Overuse of at-home products can damage enamel and cause persistent sensitivity.</p><p>It\'s also important to note that whitening doesn\'t work on dental restorations like crowns, veneers, or fillings. Our dentists can discuss alternative options if you have visible restorations.</p><h2>Maintaining Your White Smile</h2><p>Regardless of which whitening method you choose, maintaining results requires good habits. Avoid staining foods and drinks, or rinse your mouth after consuming them. Don\'t smoke, and maintain excellent oral hygiene with regular brushing and flossing. Touch-up treatments can help maintain your bright smile over time.</p><p>For the safest, most effective teeth whitening in Pokhara, trust the professionals at Nims Dental Clinic. Call 9765651020 to schedule your whitening consultation today.</p>`
+            },
+
+            6: {
+                title: "Orthodontics in Pokhara: Braces and Aligners for a Perfect Smile",
+                category: "Orthodontics",
+                date: "2026-03-03",
+                image: "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Straight teeth not only enhance your appearance but also contribute to better oral health. Properly aligned teeth are easier to clean and less prone to wear and damage. At Nims Dental Clinic in Pokhara, we offer comprehensive orthodontic services for patients of all ages, helping you achieve a beautiful, healthy smile.</p><h2>Why Orthodontic Treatment Matters</h2><p>Many people seek orthodontic treatment for cosmetic reasons, but the benefits go far beyond aesthetics. Crooked or crowded teeth can be difficult to clean properly, increasing the risk of tooth decay and gum disease. Misaligned bites can cause uneven wear on teeth, jaw pain, and even speech difficulties.</p><p>Orthodontic treatment can correct these issues, improving both your oral health and overall quality of life. Whether you\'re a teenager or an adult, it\'s never too late to achieve the smile you\'ve always wanted.</p><h2>Traditional Metal Braces</h2><p>Metal braces remain one of the most effective orthodontic treatments available. They consist of brackets bonded to your teeth and connected by wires that gradually move your teeth into proper position. Modern braces are smaller, more comfortable, and more attractive than ever before.</p><p>At Nims Dental Clinic, we use high-quality brackets and wires to ensure efficient treatment. Regular adjustments are needed every 4 to 6 weeks to continue progress. Treatment time varies depending on the complexity of your case but typically ranges from 18 months to 3 years.</p><h2>Clear Aligners: The Discreet Alternative</h2><p>For patients who want a more discreet orthodontic option, clear aligners are an excellent choice. These removable, transparent trays gradually shift your teeth without the visibility of metal braces. You can remove them for eating, brushing, and special occasions.</p><p>Clear aligners are best suited for mild to moderate orthodontic issues. During your consultation at Nims Dental Clinic, we\'ll evaluate whether aligners are appropriate for your specific needs.</p><h2>Ceramic Braces</h2><p>Ceramic braces offer a middle ground between traditional metal braces and clear aligners. They use tooth-colored or clear brackets that blend with your natural teeth, making them less noticeable than metal braces while providing the same treatment effectiveness.</p><h2>The Orthodontic Process at Nims Dental Clinic</h2><p>Your orthodontic journey begins with a comprehensive consultation. We take digital X-rays, photographs, and impressions of your teeth to develop a personalized treatment plan. Our dentists explain your options, estimated treatment time, and costs so you can make an informed decision.</p><p>Once treatment begins, we monitor your progress closely and make adjustments as needed. After your braces are removed or aligner treatment is complete, you\'ll receive a retainer to maintain your new smile.</p><h2>Affordable Orthodontics in Pokhara</h2><p>At Nims Dental Clinic, we believe everyone deserves access to quality orthodontic care. We offer flexible payment plans to make treatment affordable for families in Pokhara. Contact us at 9765651020 to schedule your orthodontic consultation and take the first step toward your perfect smile.</p>`
+            },
+
+            7: {
+                title: "Dental Crowns and Bridges: Restoring Your Smile in Pokhara",
+                category: "Restorative Dentistry",
+                date: "2026-02-28",
+                image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Dental crowns and bridges are two of the most common restorative treatments used to repair damaged teeth and replace missing ones. At Nims Dental Clinic in Pokhara, we use high-quality materials and advanced techniques to create restorations that look natural and function perfectly. Whether you have a cracked tooth or need to fill a gap in your smile, crowns and bridges can provide lasting solutions.</p><h2>What Are Dental Crowns</h2><p>A dental crown is a cap that covers the entire visible portion of a damaged tooth, restoring its shape, size, strength, and appearance. Crowns are recommended when a tooth is too damaged to be repaired with a filling but doesn\'t need to be extracted. Common reasons for crown placement include protecting a weak tooth from breaking, restoring a broken tooth, covering a tooth with a large filling, holding a dental bridge in place, covering a dental implant, or improving the appearance of a discolored or misshapen tooth.</p><h2>Types of Dental Crowns</h2><p>At Nims Dental Clinic, we offer several types of crowns to meet different needs and budgets. Porcelain and ceramic crowns provide the most natural appearance and are ideal for front teeth. They can be color-matched to your surrounding teeth for seamless integration. Zirconia crowns offer excellent strength and aesthetics, making them suitable for both front and back teeth. Metal crowns, including gold alloys, are extremely durable and rarely chip or break, though they\'re more noticeable.</p><p>During your consultation, we\'ll discuss the best crown material for your specific situation, considering factors like the tooth\'s location, function, and your personal preferences.</p><h2>What Are Dental Bridges</h2><p>A dental bridge is used to replace one or more missing teeth. It consists of artificial teeth (pontics) anchored to adjacent natural teeth or implants. Bridges not only restore your smile\'s appearance but also help maintain proper bite alignment and prevent remaining teeth from shifting out of position.</p><p>Traditional bridges involve creating crowns for the teeth on either side of the gap, with the pontic suspended between them. Cantilever bridges are used when there are adjacent teeth on only one side of the gap. Implant-supported bridges are anchored to dental implants rather than natural teeth.</p><h2>The Crown and Bridge Procedure</h2><p>Getting a crown or bridge typically requires two visits to Nims Dental Clinic. During the first visit, we prepare the affected tooth or teeth by removing a small amount of enamel to make room for the restoration. We then take impressions to create a precise model for the dental laboratory. A temporary crown or bridge is placed to protect your teeth while the permanent restoration is being made.</p><p>At your second visit, we remove the temporary restoration and cement the permanent crown or bridge in place. We check the fit and make any necessary adjustments to ensure comfortable bite and natural appearance.</p><h2>Caring for Your Crowns and Bridges</h2><p>With proper care, crowns and bridges can last 10 to 15 years or longer. Maintain good oral hygiene by brushing twice daily and flossing carefully around your restorations. Avoid chewing hard foods, ice, or other objects that could damage your crowns. Regular dental checkups at Nims Dental Clinic will help ensure your restorations remain in excellent condition.</p><p>If you need a crown or bridge in Pokhara, contact Nims Dental Clinic at 9765651020 to schedule a consultation. Let us restore your smile with quality dental restorations.</p>`
+            },
+
+            8: {
+                title: "Wisdom Teeth Removal: What to Expect in Pokhara",
+                category: "Oral Surgery",
+                date: "2026-02-25",
+                image: "https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Wisdom teeth, also known as third molars, are the last teeth to emerge in your mouth, typically appearing between ages 17 and 25. While some people have no problems with their wisdom teeth, many experience complications that require removal. At Nims Dental Clinic in Pokhara, we provide safe, comfortable wisdom teeth extraction services to protect your oral health.</p><h2>Why Wisdom Teeth May Need Removal</h2><p>Not everyone needs their wisdom teeth removed, but extraction becomes necessary when these teeth cause or are likely to cause problems. Common reasons for wisdom teeth removal include impaction (when teeth don\'t fully emerge through the gums), overcrowding, infection or gum disease, tooth decay, cysts or tumors, and damage to adjacent teeth.</p><p>Impacted wisdom teeth can grow at various angles—sometimes horizontally—which can push against other teeth and cause pain and alignment issues. Even partially erupted wisdom teeth create openings that allow bacteria to enter, leading to infection.</p><h2>Signs You May Need Wisdom Teeth Extraction</h2><p>Watch for these warning signs that may indicate problems with your wisdom teeth: pain or stiffness in the jaw, swollen or bleeding gums, bad breath or unpleasant taste, difficulty opening your mouth, and swelling around the jaw. If you experience any of these symptoms, schedule an evaluation at Nims Dental Clinic.</p><h2>The Wisdom Teeth Removal Procedure</h2><p>At Nims Dental Clinic, we begin with a thorough examination and digital X-rays to assess the position of your wisdom teeth. This helps us plan the most appropriate extraction approach.</p><p>The procedure is performed under local anesthesia to ensure your comfort. For complex cases or anxious patients, we can discuss sedation options. Once you\'re numb, we carefully remove the wisdom teeth. Simple extractions involve loosening the tooth and removing it intact. Surgical extractions may be necessary for impacted teeth, requiring a small incision in the gum.</p><h2>Recovery After Wisdom Teeth Removal</h2><p>Most patients recover from wisdom teeth removal within a few days to a week. Immediately after the procedure, we\'ll place gauze over the extraction sites to control bleeding. Some swelling and discomfort are normal and can be managed with prescribed or over-the-counter pain medication.</p><p>To promote healing, follow these guidelines: rest for the first 24 hours, apply ice packs to reduce swelling, eat soft foods, avoid drinking through straws, don\'t smoke, and keep the extraction sites clean as instructed. We\'ll provide detailed aftercare instructions and schedule a follow-up appointment to monitor your healing.</p><h2>Why Choose Nims Dental Clinic</h2><p>Our experienced dental team in Pokhara has performed numerous wisdom teeth extractions with excellent outcomes. We use modern techniques and equipment to ensure safe, efficient procedures. Patient comfort is our priority, and we take time to answer your questions and address any concerns.</p><p>If you\'re experiencing wisdom teeth problems or want to evaluate whether removal is necessary, contact Nims Dental Clinic at 9765651020. We\'ll provide a thorough assessment and recommend the best course of action for your oral health.</p>`
+            },
+
+            9: {
+                title: "Gum Disease Treatment: Protecting Your Oral Health in Pokhara",
+                category: "Periodontal Care",
+                date: "2026-02-22",
+                image: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Gum disease, also known as periodontal disease, is a serious infection that affects the tissues surrounding and supporting your teeth. It\'s one of the leading causes of tooth loss in adults, yet many people don\'t realize they have it until significant damage has occurred. At Nims Dental Clinic in Pokhara, we provide comprehensive gum disease treatment to help patients maintain healthy gums and preserve their natural teeth.</p><h2>Understanding Gum Disease</h2><p>Gum disease begins when plaque—a sticky film of bacteria—builds up on teeth and hardens into tartar. The bacteria in plaque produce toxins that irritate the gums, causing inflammation and infection. There are two main stages of gum disease: gingivitis and periodontitis.</p><p>Gingivitis is the early, reversible stage characterized by red, swollen gums that may bleed when brushing or flossing. At this stage, no permanent damage has occurred to the bone or connective tissue. Periodontitis is the advanced stage where the infection spreads below the gumline, destroying the bone and tissue that support teeth. Without treatment, teeth may become loose and require extraction.</p><h2>Signs and Symptoms of Gum Disease</h2><p>Common signs of gum disease include persistent bad breath, red or swollen gums, tender or bleeding gums, painful chewing, loose teeth, sensitive teeth, and receding gums that make teeth appear longer. If you notice any of these symptoms, schedule an appointment at Nims Dental Clinic immediately.</p><h2>Risk Factors for Gum Disease</h2><p>Several factors increase your risk of developing gum disease: poor oral hygiene, smoking or tobacco use, diabetes, hormonal changes in women, medications that reduce saliva flow, certain illnesses like AIDS and cancer treatments, and genetic susceptibility. Understanding your risk factors can help you take preventive action.</p><h2>Gum Disease Treatment at Nims Dental Clinic</h2><p>Our treatment approach depends on the severity of your gum disease. For gingivitis, professional cleaning combined with improved home care is usually sufficient. We perform scaling to remove tartar from above and below the gumline, followed by root planing to smooth rough spots on tooth roots where bacteria gather.</p><p>For more advanced periodontitis, we may recommend deep cleaning procedures, antibiotic therapy, or surgical interventions. Our goal is to control the infection, prevent further damage, and help your gums reattach to your teeth.</p><h2>Preventing Gum Disease</h2><p>The best way to prevent gum disease is through good oral hygiene and regular dental visits. Brush twice daily with fluoride toothpaste, floss daily to remove plaque between teeth, and visit Nims Dental Clinic every six months for professional cleanings and examinations.</p><p>Don\'t ignore the warning signs of gum disease. Early detection and treatment can save your teeth and protect your overall health. Call Nims Dental Clinic at 9765651020 to schedule a periodontal evaluation.</p>`
+            },
+
+            10: {
+                title: "Child Dental Care: Building Healthy Habits Early in Pokhara",
+                category: "Pediatric Dentistry",
+                date: "2026-02-20",
+                image: "https://images.unsplash.com/photo-1445527815219-ecbfec67492e?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Establishing good dental habits early in life sets the foundation for a lifetime of healthy smiles. At Nims Dental Clinic in Pokhara, we provide gentle, child-friendly dental care that helps children feel comfortable while learning the importance of oral health. Our pediatric dental services are designed to meet the unique needs of young patients from infancy through adolescence.</p><h2>When Should Your Child First Visit the Dentist</h2><p>The American Dental Association recommends that children have their first dental visit by their first birthday or within six months after their first tooth erupts. Early visits allow us to monitor your child\'s dental development, provide guidance on oral care, and establish a positive relationship with dental visits.</p><p>At Nims Dental Clinic, we create a welcoming, fun environment for children. Our team is experienced in working with young patients and knows how to make dental visits enjoyable rather than scary.</p><h2>Preventing Cavities in Children</h2><p>Tooth decay is one of the most common chronic childhood diseases, but it\'s also highly preventable. Baby teeth are important for proper chewing, speech development, and guiding permanent teeth into position. Protecting them from decay is essential.</p><p>Start cleaning your baby\'s gums with a soft, damp washcloth even before teeth appear. Once teeth erupt, brush twice daily with a rice-grain-sized smear of fluoride toothpaste for children under three, and a pea-sized amount for children three to six years old. Help your child brush until they have the coordination to do it effectively on their own, usually around age six or seven.</p><h2>Healthy Eating for Healthy Teeth</h2><p>Diet plays a crucial role in children\'s dental health. Limit sugary snacks and drinks, including juice and soda. When your child does have sweets, serve them with meals rather than as snacks. Encourage water between meals and offer tooth-friendly foods like cheese, yogurt, fruits, and vegetables.</p><p>Never put your baby to bed with a bottle of milk, formula, or juice, as this can cause severe tooth decay known as baby bottle tooth decay.</p><h2>Dental Sealants and Fluoride</h2><p>Dental sealants are thin, protective coatings applied to the chewing surfaces of back teeth where cavities often form. They\'re a safe, effective way to prevent decay in children and adolescents. Fluoride treatments strengthen tooth enamel and make teeth more resistant to acid attacks.</p><p>At Nims Dental Clinic, we offer both sealants and fluoride treatments as part of our preventive care for children.</p><h2>Making Dental Care Fun</h2><p>Help your child develop positive associations with dental care by making brushing fun. Let them choose their own toothbrush with their favorite character, use a timer or fun app to ensure two minutes of brushing, and brush together as a family. Praise your child for good brushing habits and make dental visits something to look forward to.</p><p>Give your child the gift of a healthy smile. Contact Nims Dental Clinic at 9765651020 to schedule your child\'s first dental visit or next checkup.</p>`
+            },
+
+            11: {
+                title: "Emergency Dental Care in Pokhara: What to Do When Pain Strikes",
+                category: "Emergency Dentistry",
+                date: "2026-02-18",
+                image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Dental emergencies can happen at any time, causing severe pain and anxiety. Knowing what to do and where to go can make all the difference in preserving your oral health. At Nims Dental Clinic in Pokhara, we understand that dental emergencies require immediate attention. That\'s why we offer same-day emergency appointments to provide prompt relief and treatment when you need it most.</p><h2>What Constitutes a Dental Emergency</h2><p>Not all dental problems require immediate care, but certain situations demand urgent attention. Common dental emergencies include severe toothache, knocked-out tooth, broken or chipped tooth, lost filling or crown, abscess or swelling, bleeding that won\'t stop, and objects stuck between teeth.</p><p>If you\'re experiencing any of these issues, don\'t wait. Contact Nims Dental Clinic immediately at 9765651020. Prompt treatment can often save a tooth and prevent more serious complications.</p><h2>Severe Toothache</h2><p>A severe, persistent toothache is often a sign of an underlying problem such as deep decay, infection, or an abscess. While over-the-counter pain relievers may provide temporary relief, they don\'t address the root cause. Our dentists will examine the affected tooth, take X-rays if needed, and provide appropriate treatment, which may include a filling, root canal therapy, or extraction.</p><h2>Knocked-Out Tooth</h2><p>A knocked-out tooth is one of the most time-sensitive dental emergencies. If handled quickly and properly, the tooth can often be saved. Pick up the tooth by the crown (the chewing surface), not the root. Gently rinse it with water if dirty, but don\'t scrub or remove any attached tissue fragments. If possible, try to reinsert the tooth into its socket. If that\'s not possible, place the tooth in milk or your saliva and get to our clinic immediately.</p><h2>Broken or Chipped Tooth</h2><p>If you break or chip a tooth, rinse your mouth with warm water and apply a cold compress to reduce swelling. Save any broken pieces and bring them with you to your appointment. Depending on the severity of the damage, we may be able to bond the pieces back together or provide a crown to restore the tooth.</p><h2>Abscess and Swelling</h2><p>Dental abscesses are serious infections that can spread to other parts of the body if left untreated. Symptoms include severe, throbbing pain, swelling in the face or gums, fever, and a bad taste in the mouth. If you suspect an abscess, seek immediate dental care. We will drain the abscess, prescribe antibiotics if needed, and address the underlying cause.</p><h2>Why Choose Nims Dental Clinic for Emergencies</h2><p>Our clinic in Simalchour-8, Pokhara, is equipped to handle a wide range of dental emergencies. We prioritize emergency patients and strive to see you as quickly as possible. Our extended hours—6 AM to 10 PM, seven days a week—mean we\'re available when many other clinics are closed.</p><p>Don\'t suffer with dental pain. Save our number—9765651020—and call Nims Dental Clinic immediately if you experience a dental emergency. We\'re here to help.</p>`
+            },
+
+            12: {
+                title: "Dental X-Rays: Why They're Essential for Your Oral Health",
+                category: "Diagnostic Dentistry",
+                date: "2026-02-15",
+                image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Dental X-rays are a vital diagnostic tool that allows dentists to see what\'s happening beneath the surface of your teeth and gums. At Nims Dental Clinic in Pokhara, we use modern digital X-ray technology to provide accurate diagnoses while minimizing radiation exposure. Understanding the importance of dental X-rays can help you appreciate why they\'re an essential part of your preventive care.</p><h2>What Dental X-Rays Reveal</h2><p>While a visual examination is important, many dental problems aren\'t visible to the naked eye. Dental X-rays allow us to detect issues between teeth, under the gumline, and inside the tooth structure. They help us identify cavities in their earliest stages, monitor the health of tooth roots and surrounding bone, evaluate the development of wisdom teeth, detect cysts, tumors, or other abnormalities, and plan treatments like implants, root canals, and orthodontics.</p><p>Early detection through X-rays means less invasive and less expensive treatments. A small cavity caught on an X-ray can be filled simply, while one that goes undetected may eventually require a root canal or extraction.</p><h2>Types of Dental X-Rays</h2><p>Different types of X-rays serve different diagnostic purposes. Bitewing X-rays show the upper and lower back teeth in a single view, helping us detect decay between teeth and monitor bone levels. Periapical X-rays show the entire tooth from crown to root, useful for identifying problems below the gumline. Panoramic X-rays capture the entire mouth in one image, showing all teeth, jaws, and surrounding structures. Cone beam CT scans provide 3D images for complex treatment planning.</p><h2>Safety of Dental X-Rays</h2><p>Many patients worry about radiation exposure from dental X-rays. Modern digital X-rays used at Nims Dental Clinic emit up to 90% less radiation than traditional film X-rays. The amount of radiation from a set of dental X-rays is extremely small—equivalent to a few days of natural background radiation you\'d receive from the environment.</p><p>We take every precaution to minimize exposure, including using lead aprons and thyroid collars. We only recommend X-rays when necessary based on your individual needs and risk factors.</p><h2>How Often Do You Need X-Rays</h2><p>The frequency of dental X-rays depends on your oral health status, age, and risk factors. New patients typically need a full set of X-rays to establish a baseline. Patients with ongoing dental problems may need X-rays more frequently, while those with excellent oral health may only need them every two to three years.</p><p>At Nims Dental Clinic, we follow guidelines from dental associations and customize our recommendations for each patient. We\'ll always explain why we recommend X-rays and answer any questions you have.</p><h2>Digital X-Ray Advantages</h2><p>Our digital X-ray system offers numerous benefits. Images appear instantly on our computer screens, allowing us to discuss findings with you right away. Digital images can be enhanced and enlarged for better diagnosis. They\'re easily stored and transferred when needed for referrals. And as mentioned, they use significantly less radiation than traditional film.</p><p>Trust Nims Dental Clinic for safe, accurate diagnostic imaging. Call 9765651020 to schedule your next examination with digital X-rays.</p>`
+            },
+
+            13: {
+                title: "Tooth Sensitivity: Causes and Treatments in Pokhara",
+                category: "Common Dental Problems",
+                date: "2026-02-12",
+                image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Tooth sensitivity is a common dental complaint that affects millions of people worldwide. If you experience sharp, sudden pain when consuming hot, cold, sweet, or acidic foods and drinks, you\'re not alone. At Nims Dental Clinic in Pokhara, we help patients identify the cause of their sensitivity and provide effective treatments to relieve discomfort and protect their teeth.</p><h2>Understanding Tooth Sensitivity</h2><p>Tooth sensitivity occurs when the protective layers of your teeth are compromised, exposing the dentin underneath. Dentin contains microscopic tubules that lead to the tooth\'s nerve center. When hot, cold, sweet, or acidic substances come into contact with exposed dentin, they stimulate the nerves, causing pain.</p><p>Sensitivity can range from mild discomfort to severe pain that affects your quality of life. Understanding what\'s causing your sensitivity is the first step toward finding relief.</p><h2>Common Causes of Tooth Sensitivity</h2><p>Several factors can contribute to tooth sensitivity. Enamel erosion from acidic foods and drinks or aggressive brushing can wear away the protective outer layer. Gum recession, often caused by gum disease or brushing too hard, exposes the tooth roots which have no enamel protection. Tooth decay, cracked teeth, and worn fillings can also create pathways for sensitivity. Recent dental procedures like whitening or fillings may cause temporary sensitivity.</p><h2>When to See a Dentist</h2><p>While occasional mild sensitivity may not be cause for concern, you should schedule an appointment at Nims Dental Clinic if your sensitivity is severe, persists for more than a few weeks, affects multiple teeth, or is accompanied by other symptoms like swelling or bleeding gums. These could be signs of a more serious underlying problem.</p><h2>Treatment Options at Nims Dental Clinic</h2><p>The appropriate treatment for tooth sensitivity depends on its cause. For mild cases, we may recommend desensitizing toothpaste that blocks nerve signals. Fluoride treatments can strengthen enamel and reduce sensitivity. If gum recession is the cause, we may perform a gum graft to cover exposed roots.</p><p>For sensitivity caused by decay or damaged fillings, we\'ll repair the affected tooth. In cases of severe enamel loss, bonding or crowns may be necessary to protect the tooth and eliminate sensitivity.</p><h2>Preventing Tooth Sensitivity</h2><p>Prevention is always better than treatment. Use a soft-bristled toothbrush and gentle brushing technique to avoid enamel erosion and gum recession. Limit acidic foods and drinks, and rinse your mouth with water after consuming them. Wait at least 30 minutes after eating acidic foods before brushing to avoid damaging softened enamel. Use fluoride toothpaste and consider a fluoride mouthwash to strengthen your teeth.</p><p>Don\'t let tooth sensitivity control what you eat and drink. Contact Nims Dental Clinic at 9765651020 for a thorough evaluation and personalized treatment plan.</p>`
+            },
+
+            14: {
+                title: "Bad Breath Solutions: How to Freshen Your Breath in Pokhara",
+                category: "Oral Health",
+                date: "2026-02-10",
+                image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Bad breath, also known as halitosis, is an embarrassing problem that affects many people. While occasional bad breath after eating certain foods is normal, persistent bad breath can indicate underlying dental or health issues. At Nims Dental Clinic in Pokhara, we help patients identify the cause of their bad breath and provide effective solutions for lasting freshness.</p><h2>Causes of Bad Breath</h2><p>Understanding what causes bad breath is essential for finding the right solution. The most common cause is poor oral hygiene, which allows food particles to remain in the mouth and bacteria to multiply. These bacteria produce sulfur compounds that cause unpleasant odors. Other common causes include gum disease, dry mouth, certain foods and drinks, smoking and tobacco use, dental infections, and some medical conditions.</p><h2>When Bad Breath Indicates a Problem</h2><p>While temporary bad breath from garlic or coffee is harmless, persistent bad breath may signal a dental or medical issue that needs attention. Gum disease, tooth decay, oral infections, and dry mouth can all cause chronic bad breath. In some cases, bad breath may be related to sinus infections, acid reflux, diabetes, or liver and kidney problems.</p><p>If you have persistent bad breath despite good oral hygiene, schedule an appointment at Nims Dental Clinic for a thorough evaluation.</p><h2>Professional Solutions at Nims Dental Clinic</h2><p>Our approach to treating bad breath starts with identifying the underlying cause. We\'ll perform a comprehensive examination, including checking for gum disease, cavities, and oral infections. Professional cleaning removes plaque, tartar, and bacteria that contribute to bad breath.</p><p>If gum disease is present, we\'ll provide appropriate treatment to eliminate infection and inflammation. For patients with dry mouth, we can recommend products and strategies to increase saliva flow. We\'ll also review your oral hygiene routine and provide personalized recommendations.</p><h2>Home Care for Fresh Breath</h2><p>Maintaining fresh breath requires consistent oral care. Brush your teeth at least twice daily for two minutes each time, paying attention to all surfaces. Don\'t forget to brush your tongue, where bacteria often accumulate. Floss daily to remove food particles and plaque between teeth. Use an antibacterial mouthwash to kill odor-causing bacteria.</p><p>Stay hydrated by drinking plenty of water throughout the day. Chew sugar-free gum to stimulate saliva production. Avoid tobacco products and limit foods known to cause bad breath.</p><h2>When to Seek Help</h2><p>If you\'ve improved your oral hygiene but still experience persistent bad breath, it\'s time to see a dentist. Don\'t let embarrassment prevent you from getting help—bad breath is a common problem that we treat regularly at Nims Dental Clinic.</p><p>Regain your confidence with fresh breath. Contact Nims Dental Clinic at 9765651020 to schedule an appointment and discover the cause of your bad breath.</p>`
+            },
+
+            15: {
+                title: "Smile Makeover: Transform Your Smile at Nims Dental Clinic",
+                category: "Cosmetic Dentistry",
+                date: "2026-02-08",
+                image: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Your smile is one of your most important features—it\'s often the first thing people notice about you. If you\'re unhappy with your smile due to stained, chipped, misaligned, or missing teeth, a smile makeover at Nims Dental Clinic in Pokhara can transform your appearance and boost your confidence. Our comprehensive cosmetic dentistry services can address multiple concerns to create the smile you\'ve always wanted.</p><h2>What Is a Smile Makeover</h2><p>A smile makeover is a customized treatment plan that combines multiple cosmetic and restorative procedures to improve the appearance of your smile. Unlike a single procedure, a smile makeover takes a comprehensive approach, addressing all aspects of your smile\'s aesthetics and function.</p><p>At Nims Dental Clinic, we begin with a thorough consultation to understand your goals and evaluate your oral health. We then design a personalized treatment plan that may include teeth whitening, veneers, crowns, orthodontics, dental implants, and other procedures as needed.</p><h2>Popular Smile Makeover Procedures</h2><p>Teeth whitening is often the starting point for smile makeovers, brightening your natural teeth by several shades. Porcelain veneers can correct chips, cracks, gaps, and discoloration, creating a uniform, Hollywood-worthy smile. Dental crowns restore damaged teeth while improving their appearance. Orthodontic treatment straightens misaligned teeth, and dental implants replace missing teeth permanently.</p><h2>The Smile Makeover Process</h2><p>Your smile makeover journey begins with a comprehensive consultation at Nims Dental Clinic. We\'ll discuss your concerns, goals, and budget. We take photographs, X-rays, and impressions to plan your treatment. In some cases, we can create a digital preview of your expected results.</p><p>Based on your needs, we\'ll recommend a sequence of treatments. Some procedures can be completed quickly, while others, like orthodontics, require more time. We\'ll provide a detailed timeline so you know what to expect.</p><h2>Benefits of a Smile Makeover</h2><p>A smile makeover offers benefits beyond aesthetics. Straight, properly aligned teeth are easier to clean, reducing your risk of decay and gum disease. Restoring damaged teeth improves function, allowing you to eat comfortably. Most importantly, a beautiful smile boosts self-confidence, positively impacting your personal and professional life.</p><h2>Is a Smile Makeover Right for You</h2><p>If you\'re self-conscious about your smile, a smile makeover may be the solution. Ideal candidates have good overall oral health and realistic expectations. During your consultation, we\'ll evaluate your teeth, gums, and jaw to ensure your mouth is healthy enough for cosmetic procedures.</p><p>Transform your smile and your life at Nims Dental Clinic. Call 9765651020 to schedule your smile makeover consultation in Pokhara.</p>`
+            },
+
+            16: {
+                title: "Dental Fillings: Types, Procedure, and Aftercare in Pokhara",
+                category: "Restorative Dentistry",
+                date: "2026-02-05",
+                image: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Dental fillings are one of the most common restorative procedures performed at dental clinics worldwide. When tooth decay creates a cavity, a filling restores the tooth\'s structure and prevents further damage. At Nims Dental Clinic in Pokhara, we offer several types of fillings to meet different needs and preferences, using modern techniques for comfortable, long-lasting results.</p><h2>When Do You Need a Filling</h2><p>Cavities don\'t always cause pain in their early stages, which is why regular dental checkups are so important. Your dentist can detect cavities during examinations and with X-rays before they become painful or cause significant damage. Common signs that you may need a filling include toothache, sensitivity to hot, cold, or sweet foods, visible holes or pits in your teeth, and pain when biting down.</p><h2>Types of Dental Fillings</h2><p>At Nims Dental Clinic, we offer several filling materials, each with its own advantages. Composite resin fillings are tooth-colored and blend seamlessly with your natural teeth, making them ideal for visible areas. They\'re bonded directly to the tooth, requiring less removal of healthy tooth structure.</p><p>Amalgam fillings are silver-colored and extremely durable, making them suitable for back teeth that withstand heavy chewing forces. They\'re also more affordable than other options. Glass ionomer fillings release fluoride, which can help protect against further decay, and are often used for children or in areas below the gumline.</p><h2>The Filling Procedure</h2><p>Getting a filling at Nims Dental Clinic is a straightforward, comfortable procedure. First, we numb the area around the affected tooth with local anesthesia to ensure you don\'t feel any pain. Next, we remove the decayed portion of the tooth using specialized instruments. We then clean the cavity to remove bacteria and debris.</p><p>For composite fillings, we apply the material in layers, hardening each layer with a special light. Once the filling is placed, we shape and polish it to match your bite and natural tooth contours. The entire procedure typically takes 30 to 60 minutes.</p><h2>Aftercare for Your Filling</h2><p>After getting a filling, you may experience some sensitivity to hot and cold temperatures for a few days. This is normal and should subside on its own. Avoid chewing on the affected side until the anesthesia wears off to prevent biting your cheek or tongue.</p><p>Maintain good oral hygiene by brushing twice daily and flossing regularly. With proper care, most fillings last many years. During your regular checkups at Nims Dental Clinic, we\'ll monitor your fillings and recommend replacement when necessary.</p><h2>Preventing Future Cavities</h2><p>The best filling is the one you never need. Prevent cavities by brushing with fluoride toothpaste twice daily, flossing daily, limiting sugary foods and drinks, and visiting Nims Dental Clinic every six months for checkups and cleanings.</p><p>If you suspect you have a cavity or it\'s been a while since your last checkup, contact Nims Dental Clinic at 9765651020. Early treatment is always easier and less expensive.</p>`
+            },
+
+            17: {
+                title: "Mouthguards: Protecting Your Teeth During Sports in Pokhara",
+                category: "Preventive Care",
+                date: "2026-02-03",
+                image: "https://images.unsplash.com/photo-1461896836934- voices-640?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Participating in sports is great for your health, but it also puts your teeth at risk. Dental injuries are among the most common sports-related injuries, and they can be painful, expensive to treat, and sometimes result in permanent tooth loss. At Nims Dental Clinic in Pokhara, we provide custom-fitted mouthguards that offer superior protection for athletes of all ages and skill levels.</p><h2>Why Mouthguards Are Essential</h2><p>A mouthguard is a protective device that covers your teeth and gums, absorbing impact and preventing injuries. According to dental associations, athletes who don\'t wear mouthguards are 60 times more likely to suffer dental injuries. Common sports-related dental injuries include chipped or broken teeth, knocked-out teeth, cut lips and gums, and jaw fractures.</p><p>Mouthguards not only protect your teeth but can also reduce the risk of concussion by cushioning blows to the jaw.</p><h2>Types of Mouthguards</h2><p>There are three main types of mouthguards available. Stock mouthguards are pre-formed and ready to wear, but they often don\'t fit well and can make breathing and talking difficult. Boil-and-bite mouthguards are softened in hot water and then molded to your teeth, offering a better fit than stock guards but still not ideal.</p><p>Custom-fitted mouthguards, made by dental professionals, provide the best protection and comfort. At Nims Dental Clinic, we create mouthguards specifically designed for your mouth, ensuring optimal fit and protection.</p><h2>Benefits of Custom Mouthguards</h2><p>Custom mouthguards from Nims Dental Clinic offer numerous advantages. They fit precisely, staying in place during activity without requiring you to clench your teeth. They\'re comfortable to wear, making it easier to breathe and speak. They provide maximum protection because they\'re designed for your specific bite and tooth alignment. They\'re also more durable than over-the-counter options.</p><h2>Who Should Wear a Mouthguard</h2><p>Mouthguards are recommended for anyone participating in contact sports like football, boxing, hockey, and martial arts. However, they\'re also beneficial for non-contact sports like basketball, gymnastics, skateboarding, and mountain biking where falls and collisions can occur. Children and teenagers are especially vulnerable to dental injuries and should wear mouthguards during all sporting activities.</p><h2>Caring for Your Mouthguard</h2><p>Proper care extends the life of your mouthguard and maintains hygiene. Rinse it before and after each use, and clean it regularly with mild soap and water. Store it in a ventilated container when not in use. Avoid exposing it to high temperatures, which can cause warping. Bring it to your dental checkups so we can inspect it for wear and ensure it still fits properly.</p><p>Protect your smile while staying active. Contact Nims Dental Clinic at 9765651020 to get your custom-fitted mouthguard in Pokhara.</p>`
+            },
+
+            18: {
+                title: "Dental Care for Seniors: Maintaining Oral Health as You Age",
+                category: "Geriatric Dentistry",
+                date: "2026-02-01",
+                image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=800",
+                content: `<p>As we age, our dental needs change. Older adults face unique oral health challenges that require specialized care and attention. At Nims Dental Clinic in Pokhara, we provide comprehensive dental services tailored to the needs of senior patients, helping them maintain healthy, functional smiles throughout their golden years.</p><h2>Common Dental Issues in Seniors</h2><p>Several dental problems become more common with age. Dry mouth, often caused by medications, reduces saliva flow and increases the risk of tooth decay. Gum disease affects many older adults and can lead to tooth loss if untreated. Root decay becomes more common as gums recede, exposing tooth roots. Wear and tear from decades of use can cause teeth to chip, crack, or wear down.</p><p>Many seniors also have existing dental work like fillings, crowns, or bridges that may need maintenance or replacement over time.</p><h2>The Connection Between Oral Health and Overall Health</h2><p>For seniors, oral health is closely linked to overall health. Gum disease has been associated with heart disease, diabetes, respiratory infections, and other serious conditions. Poor oral health can also affect nutrition, as dental pain or missing teeth make it difficult to eat a balanced diet.</p><p>At Nims Dental Clinic, we take a holistic approach to senior dental care, considering how oral health impacts your overall well-being.</p><h2>Maintaining Oral Health as You Age</h2><p>Good oral hygiene remains essential throughout life. Brush twice daily with fluoride toothpaste and a soft-bristled brush. If arthritis makes brushing difficult, consider an electric toothbrush with a large handle. Floss daily or use interdental brushes to clean between teeth. Use an antibacterial mouthwash to reduce bacteria.</p><p>Stay hydrated to combat dry mouth, and discuss medication side effects with your physician if dry mouth persists. Limit sugary snacks and drinks, and maintain a balanced diet rich in vitamins and minerals.</p><h2>Denture Care</h2><p>If you wear dentures, proper care is essential for both your dentures and your oral health. Remove and rinse dentures after eating, and brush them daily with a denture brush and cleaner. Soak dentures overnight in a denture solution. Clean your gums, tongue, and any remaining teeth morning and night.</p><p>Even with dentures, regular dental checkups are important. We\'ll examine your gums, check the fit of your dentures, and screen for oral cancer.</p><h2>Regular Dental Visits for Seniors</h2><p>We recommend that seniors visit Nims Dental Clinic every six months for checkups and cleanings. These visits allow us to catch problems early, maintain existing dental work, and monitor for conditions like oral cancer that become more common with age.</p><p>Our team at Nims Dental Clinic understands the unique needs of senior patients and provides gentle, compassionate care. We offer flexible scheduling and a comfortable environment to make your visits pleasant.</p><p>It\'s never too late to prioritize your oral health. Contact Nims Dental Clinic at 9765651020 to schedule an appointment for senior dental care in Pokhara.</p>`
+            },
+
+            19: {
+                title: "TMJ Disorders: Symptoms and Treatment in Pokhara",
+                category: "Specialized Dentistry",
+                date: "2026-01-28",
+                image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&q=80&w=800",
+                content: `<p>The temporomandibular joint (TMJ) connects your jawbone to your skull and allows you to open and close your mouth, chew, and speak. When this joint or the muscles around it develop problems, the result is a TMJ disorder—a condition that can cause significant pain and discomfort. At Nims Dental Clinic in Pokhara, we diagnose and treat TMJ disorders, helping patients find relief and restore normal jaw function.</p><h2>Understanding TMJ Disorders</h2><p>TMJ disorders encompass a range of conditions affecting the jaw joint and surrounding muscles. These disorders can be caused by various factors including jaw injury, arthritis, teeth grinding or clenching (bruxism), stress, and misalignment of the teeth or jaw. In some cases, the exact cause may be difficult to determine.</p><p>TMJ disorders are more common than many people realize, affecting millions of people worldwide. They can occur at any age but are most common in women between the ages of 20 and 40.</p><h2>Symptoms of TMJ Disorders</h2><p>TMJ disorders can cause a wide range of symptoms. The most common is pain or tenderness in the jaw, which may be constant or come and go. Many patients experience clicking, popping, or grating sounds when opening or closing their mouth. Other symptoms include difficulty or discomfort when chewing, aching pain around the ear, facial pain, headaches, locking of the joint, and limited range of motion in the jaw.</p><h2>Diagnosis at Nims Dental Clinic</h2><p>If you\'re experiencing symptoms of a TMJ disorder, our dentists at Nims Dental Clinic will conduct a thorough evaluation. We\'ll examine your jaw joint and muscles, checking for pain, tenderness, and range of motion. We\'ll listen for clicking or popping sounds and assess your bite alignment. Dental X-rays may be taken to examine the joint structure and rule out other conditions.</p><h2>Treatment Options</h2><p>Treatment for TMJ disorders depends on the severity of your symptoms and the underlying cause. Many cases respond well to conservative treatments. We may recommend lifestyle modifications such as eating soft foods, avoiding extreme jaw movements, and applying heat or cold packs. Stress management techniques can help if teeth grinding is a factor.</p><p>Physical therapy exercises can strengthen jaw muscles and improve flexibility. An oral splint or night guard can prevent teeth grinding and reduce pressure on the joint. In some cases, medication may be prescribed to relieve pain or reduce inflammation.</p><h2>When to Seek Treatment</h2><p>If you experience persistent jaw pain, difficulty opening or closing your mouth, or other TMJ symptoms that interfere with your daily life, it\'s time to see a dentist. Early intervention can prevent the condition from worsening and help you avoid more invasive treatments.</p><p>Don\'t let jaw pain affect your quality of life. Contact Nims Dental Clinic at 9765651020 to schedule a TMJ evaluation in Pokhara.</p>`
+            },
+
+            20: {
+                title: "Oral Cancer Screening: Early Detection Saves Lives in Pokhara",
+                category: "Preventive Care",
+                date: "2026-01-25",
+                image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=800",
+                content: `<p>Oral cancer is a serious and potentially life-threatening disease that affects thousands of people each year. The good news is that when detected early, oral cancer has a high survival rate. At Nims Dental Clinic in Pokhara, we perform oral cancer screenings as part of our routine examinations, helping to identify potential problems before they become serious.</p><h2>Understanding Oral Cancer</h2><p>Oral cancer includes cancers of the lips, tongue, cheeks, floor of the mouth, hard and soft palate, sinuses, and throat. It can appear as a growth or sore that doesn\'t go away. Like all cancers, oral cancer occurs when cells in the mouth develop mutations in their DNA, causing them to grow and divide uncontrollably.</p><p>Risk factors for oral cancer include tobacco use (smoking or chewing), heavy alcohol consumption, excessive sun exposure to the lips, human papillomavirus (HPV) infection, a weakened immune system, and a family history of cancer. Men are twice as likely as women to develop oral cancer, and the risk increases with age.</p><h2>Warning Signs to Watch For</h2><p>While our dentists are trained to spot early signs of oral cancer, you should also be aware of warning signs. These include sores in the mouth that don\'t heal within two weeks, red or white patches on the gums, tongue, or lining of the mouth, lumps or thickening of the cheek, difficulty chewing or swallowing, numbness in the mouth or face, persistent sore throat, and unexplained bleeding in the mouth.</p><p>If you notice any of these symptoms, schedule an appointment at Nims Dental Clinic promptly.</p><h2>The Screening Process</h2><p>Oral cancer screening is a quick, painless examination that we perform during your regular dental checkup. We visually inspect your lips, face, neck, and entire mouth for any abnormalities. We feel the tissues in your mouth and neck for lumps or changes in texture. If we notice anything suspicious, we may recommend further testing or refer you to a specialist.</p><p>The entire screening takes only a few minutes but can be life-saving.</p><h2>Why Regular Screenings Matter</h2><p>Early detection is crucial for successful oral cancer treatment. When found early, the five-year survival rate for oral cancer is approximately 84%. However, when diagnosed at a late stage, this rate drops significantly. Regular screenings at Nims Dental Clinic increase the chances of catching oral cancer in its earliest, most treatable stage.</p><h2>Reducing Your Risk</h2><p>You can reduce your risk of oral cancer by quitting tobacco products, limiting alcohol consumption, protecting your lips from sun exposure with SPF lip balm, eating a healthy diet rich in fruits and vegetables, and maintaining good oral hygiene.</p><p>Don\'t skip your regular dental checkups—they could save your life. Contact Nims Dental Clinic at 9765651020 to schedule your next examination with oral cancer screening in Pokhara.</p>`
+            },
+
+        };
+
+        // Filter blogs by category
+        function filterBlogs(category) {
+            const articles = document.querySelectorAll('#blog-grid article');
+            const buttons = document.querySelectorAll('.category-badge');
+
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-blue-900', 'text-white');
+                btn.classList.add('bg-slate-100', 'text-slate-600');
+            });
+            document.getElementById('filter-' + category).classList.remove('bg-slate-100', 'text-slate-600');
+            document.getElementById('filter-' + category).classList.add('bg-blue-900', 'text-white');
+
+            articles.forEach(article => {
+                if (category === 'all' || article.dataset.category === category) {
+                    article.style.display = 'block';
+                } else {
+                    article.style.display = 'none';
+                }
+            });
+        }
+
+        // Open blog modal
+        function openBlogModal(blogId) {
+            const post = blogPosts[blogId];
+            if (post) {
+                document.getElementById('modalTitle').textContent = post.title;
+                document.getElementById('modalCategory').textContent = post.category;
+                document.getElementById('modalDate').textContent = post.date;
+                document.getElementById('modalDate').setAttribute('datetime', post.date);
+                document.getElementById('modalImage').src = post.image;
+                document.getElementById('modalImage').alt = post.title;
+                document.getElementById('modalContent').innerHTML = post.content;
+                document.getElementById('blogModal').style.display = 'block';
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        // Close blog modal
+        function closeBlogModal() {
+            document.getElementById('blogModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('blogModal');
+            if (event.target === modal) {
+                closeBlogModal();
+            }
+        }
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeBlogModal();
+            }
+        });
+    </script>
+</body>
+</html>
